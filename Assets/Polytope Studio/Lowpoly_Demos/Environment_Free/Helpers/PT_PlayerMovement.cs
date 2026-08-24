@@ -8,7 +8,7 @@ using UnityEngine.InputSystem;
 
 public class PT_PlayerMovement : MonoBehaviour
 {
-    public CharacterController controller;
+    public UnityEngine.CharacterController controller;
 
     public float speed = 3;
     public float gravity = -9.18f;

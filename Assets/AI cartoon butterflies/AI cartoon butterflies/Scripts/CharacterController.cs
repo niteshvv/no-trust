@@ -9,7 +9,7 @@ public class CharacterController : MonoBehaviour {
         rb = GetComponent<Rigidbody>();
     }
 
-    public void FixedUpdate() {
-        transform.position+=new Vector3(Input.GetAxis("Horizontal"),0f, Input.GetAxis("Vertical"));    
-    }
+    //public void FixedUpdate() {
+    //    transform.position+=new Vector3(Input.GetAxis("Horizontal"),0f, Input.GetAxis("Vertical"));    
+    //}
 }
