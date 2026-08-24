@@ -3,7 +3,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class Butterfly : MonoBehaviour {
+public class Butterfly : MonoBehaviour, IInteractable {
 
     Vector3 startPosition;
     Quaternion startRotation;
@@ -132,5 +132,10 @@ public class Butterfly : MonoBehaviour {
             if (playersAround.Count == 0)
                 state = BStates.Patrol;
         }
+    }
+
+    public void Interact() {
+        Debug.Log("Butterfly collected!");
+        //Destroy(gameObject);
     }
 }

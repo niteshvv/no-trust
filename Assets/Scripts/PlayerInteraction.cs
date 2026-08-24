@@ -31,9 +31,15 @@ public class PlayerInteraction : MonoBehaviour
             new Vector3(0.5f, 0.5f, 0f)
         );
 
-        if (Physics.Raycast(ray, out RaycastHit hit, interactDistance)) {
-            
-            IInteractable interactable = hit.collider.GetComponent<IInteractable>();
+        if (Physics.Raycast(
+            ray,
+            out RaycastHit hit,
+            interactDistance,
+            Physics.DefaultRaycastLayers,
+            QueryTriggerInteraction.Collide)) {
+
+            IInteractable interactable =
+                hit.collider.GetComponentInParent<IInteractable>();
 
             if (interactable != null) {
                 interactable.Interact();
