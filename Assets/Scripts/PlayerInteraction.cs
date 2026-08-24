@@ -1,16 +1,38 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class PlayerInteraction : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
+    [SerializeField] private Camera playerCamera;
+    [SerializeField] private float interactDistance = 5f;
+    private StarterAssets_input inputActions;
+
+    void Awake() {
+        inputActions = new StarterAssets_input();
     }
 
-    // Update is called once per frame
+    void OnEnable() {
+        inputActions.Enable();
+    }
+
+    void OnDisable() {
+        inputActions.Disable();
+    }
+
     void Update()
     {
-        
+        if (inputActions.Player.Interact.WasPressedThisFrame()) {
+            TryInteract();
+        }
+    }
+
+    void TryInteract() {
+        Ray ray = playerCamera.ViewportPointToRay(
+            new Vector3(0.5f, 0.5f, 0f)
+        );
+
+        if (Physics.Raycast(ray, out RaycastHit hit, interactDistance)) {
+            Debug.Log("Looking at: " + hit.collider.gameObject.name);
+        }
     }
 }
