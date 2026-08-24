@@ -32,7 +32,12 @@ public class PlayerInteraction : MonoBehaviour
         );
 
         if (Physics.Raycast(ray, out RaycastHit hit, interactDistance)) {
-            Debug.Log("Looking at: " + hit.collider.gameObject.name);
+            
+            IInteractable interactable = hit.collider.GetComponent<IInteractable>();
+
+            if (interactable != null) {
+                interactable.Interact();
+            }
         }
     }
 }
