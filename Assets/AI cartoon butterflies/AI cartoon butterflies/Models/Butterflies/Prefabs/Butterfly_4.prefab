@@ -201,6 +201,7 @@ GameObject:
   - component: {fileID: 95168807693323542}
   - component: {fileID: 205511253637016346}
   - component: {fileID: 135099621646052198}
+  - component: {fileID: -3026940123778608921}
   m_Layer: 0
   m_Name: Butterfly_4
   m_TagString: Untagged
@@ -294,6 +295,18 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.1
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &-3026940123778608921
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1432243620399192}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Butterfly
 --- !u!1 &1525189770002312
 GameObject:
   m_ObjectHideFlags: 0
