@@ -14,11 +14,13 @@ public class ButterflyManager : MonoBehaviour
     private ButterflyColor currentColor;
     private int currentCount;
     private int colorChangeCount;
+    private int switchAtCount;
 
     private int[] butterflyCounts = new int[4];
 
     void Start()
     {
+        switchAtCount = Random.Range(3, 5);
         ChooseNewColor();
     }
 
@@ -55,11 +57,19 @@ public class ButterflyManager : MonoBehaviour
     }
 
     void CheckProgress() {
-        if (currentCount >= butterfliesNeeded) {
-            if (colorChangeCount < 2) {
+        
+        if (colorChangeCount < 2) {
+            if (currentCount >= switchAtCount) {
                 colorChangeCount++;
+
+                switchAtCount = Random.Range(3, 5);
+
                 ChooseNewColor();
-            } else {
+            }
+        }
+        
+        else {
+            if (currentCount >= butterfliesNeeded) {
                 Debug.Log("LEVEL COMPLETE!");
             }
         }
