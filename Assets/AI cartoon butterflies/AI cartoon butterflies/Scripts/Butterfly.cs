@@ -5,6 +5,8 @@ using UnityEngine;
 
 public class Butterfly : MonoBehaviour, IInteractable {
 
+    [SerializeField] ButterflyManager.ButterflyColor color;
+
     Vector3 startPosition;
     Quaternion startRotation;
     Animator animator;
@@ -135,7 +137,13 @@ public class Butterfly : MonoBehaviour, IInteractable {
     }
 
     public void Interact() {
-        Debug.Log("Butterfly collected!");
+
+        ButterflyManager manager = FindAnyObjectByType<ButterflyManager>();
+
+        if (manager != null) {
+            manager.ButterflyCollected(color);
+        }
+        //Debug.Log("Butterfly collected!");
         //Destroy(gameObject);
     }
 }

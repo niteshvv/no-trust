@@ -616,6 +616,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &22085573
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -862,6 +863,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &27403807
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -2005,6 +2007,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &43486809
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -2917,6 +2920,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &63297297
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -5161,6 +5165,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &138604935
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -6275,6 +6280,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &167089364
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -7102,6 +7108,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &175210931
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -7379,6 +7386,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &178386573
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -7592,6 +7600,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &181468032
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -7965,6 +7974,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &193734152
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -8885,6 +8895,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &218709245
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -9196,6 +9207,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &228913729
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -9488,6 +9500,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &233108364
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -9701,6 +9714,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &233912610
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -10200,6 +10214,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &247700084
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -10540,6 +10555,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &257579777
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -10723,6 +10739,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &261604047
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -11740,6 +11757,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &280949624
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -11965,6 +11983,51 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2029371264}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &289498340
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 289498342}
+  - component: {fileID: 289498341}
+  m_Layer: 0
+  m_Name: ButterflyManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &289498341
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 289498340}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd362e9bbbeb62f4f8282059d72b6d6e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButterflyManager
+  butterfliesNeeded: 5
+--- !u!4 &289498342
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 289498340}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &289612944
 GameObject:
@@ -12462,6 +12525,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &301586265
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -12865,6 +12929,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &309588278
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -14338,6 +14403,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &338819346
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -14677,6 +14743,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &343849178
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -14889,6 +14956,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &350398625
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -15945,6 +16013,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &366087589
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -16063,6 +16132,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &373644242
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -16339,6 +16409,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &382903786
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -18302,6 +18373,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &426791316
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -18420,6 +18492,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &427328137
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -18948,6 +19021,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &435907373
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -19098,6 +19172,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &438776247
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -19565,6 +19640,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &459675016
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -19872,6 +19948,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &466087745
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -20244,6 +20321,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &472273222
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -20521,6 +20599,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &478516279
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -20894,6 +20973,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &489737676
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -21551,6 +21631,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &501960059
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -22176,6 +22257,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &513249455
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -22419,6 +22501,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &521224924
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -22790,6 +22873,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &538519902
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -23385,6 +23469,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &548641888
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -23726,6 +23811,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &558625012
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -24128,6 +24214,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &579184114
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -24984,6 +25071,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &600387244
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -25357,6 +25445,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &611945912
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -25538,6 +25627,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &614155446
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -26871,6 +26961,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &637623433
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -27211,6 +27302,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &648926242
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -28722,6 +28814,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &688828965
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -29822,6 +29915,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &716652640
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -30541,6 +30635,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &737035155
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -30850,6 +30945,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &741965214
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -31064,6 +31160,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &748200681
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -32613,6 +32710,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &788816585
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -33474,6 +33572,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &809801285
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -33624,6 +33723,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &814325490
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -34784,6 +34884,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &835613860
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -37160,6 +37261,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &889571029
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -37373,6 +37475,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &890669353
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -37882,6 +37985,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &901208287
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -38350,6 +38454,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &917431221
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -38468,6 +38573,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &918379462
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -39758,6 +39864,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &946825112
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -39876,6 +39983,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &948028992
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -40255,6 +40363,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &957355055
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -40468,6 +40577,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &960852004
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -41158,6 +41268,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &992318914
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -41852,6 +41963,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1004503757
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -43060,6 +43172,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1048443605
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -43434,6 +43547,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1058359000
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -43552,6 +43666,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1058479883
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -44661,6 +44776,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1080684651
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -45256,6 +45372,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1101420789
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -45406,6 +45523,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1102178627
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -47614,6 +47732,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1158547738
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -47827,6 +47946,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1164348183
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -48231,6 +48351,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1177076930
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -48920,6 +49041,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1191045060
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -50596,6 +50718,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1238621037
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -51552,6 +51675,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1253466040
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -52238,6 +52362,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1268660404
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -52989,6 +53114,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1277788802
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -53362,6 +53488,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1290249978
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -54213,6 +54340,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1301718984
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -54964,6 +55092,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1324974113
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -55652,6 +55781,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1345693565
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -55895,6 +56025,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1357410079
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -56269,6 +56400,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1364434333
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -56419,6 +56551,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1370523780
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -56854,6 +56987,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1386353312
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -57164,6 +57298,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1397020571
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -57377,6 +57512,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1397428448
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -57526,6 +57662,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1400665688
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -58877,6 +59014,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1448283507
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -59282,6 +59420,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1460320279
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -59495,6 +59634,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1463611598
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -60516,6 +60656,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1487453099
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -60665,6 +60806,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1497988836
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -61416,6 +61558,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1512792067
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -61788,6 +61931,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1517469597
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -62034,6 +62178,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1522955499
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -62532,6 +62677,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1531492292
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -62967,6 +63113,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1539425787
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -64192,6 +64339,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1586088928
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -67373,6 +67521,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1651092234
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -67491,6 +67640,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1651379350
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -67747,6 +67897,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1656035148
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -67865,6 +68016,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1658263814
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -68649,6 +68801,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1676353120
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -70016,6 +70169,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1724916912
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -71018,6 +71172,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1768880358
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -71828,6 +71983,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1788720275
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -71978,6 +72134,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1790259050
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -73852,6 +74009,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1842981817
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -74225,6 +74383,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1856831592
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -74343,6 +74502,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1857278144
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -74748,6 +74908,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1873877628
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -74866,6 +75027,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1874615981
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -75523,6 +75685,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1891281121
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -75641,6 +75804,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1894816835
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -75759,6 +75923,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1896070646
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -76988,6 +77153,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1933403483
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -77359,6 +77525,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1943752430
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -77540,6 +77707,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1948065416
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -78485,6 +78653,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1968932933
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -78953,6 +79122,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &1987916996
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -81280,6 +81450,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &2039375421
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -83474,6 +83645,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &2111348046
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -83592,6 +83764,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &2115642354
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -83805,6 +83978,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &2117003775
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -83956,6 +84130,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e853be9d31063a4d99e818de62720e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Butterfly
+  color: 0
 --- !u!135 &2119042432
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -84761,6 +84936,7 @@ SceneRoots:
   - {fileID: 832575519}
   - {fileID: 213857989}
   - {fileID: 351922629}
+  - {fileID: 289498342}
   - {fileID: 1299456203}
   - {fileID: 1601065112}
   - {fileID: 2003294256}
