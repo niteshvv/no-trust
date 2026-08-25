@@ -51684,7 +51684,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerInteraction
   playerCamera: {fileID: 330585545}
-  interactDistance: 2
+  interactDistance: 1
 --- !u!1 &1319624997
 GameObject:
   m_ObjectHideFlags: 0
