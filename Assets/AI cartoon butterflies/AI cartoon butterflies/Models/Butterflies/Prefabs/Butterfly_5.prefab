@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4510379633057756}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: 1.L_end
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -44,7 +44,7 @@ GameObject:
   - component: {fileID: 205989790907079728}
   - component: {fileID: 135512018025307494}
   - component: {fileID: -8374770033680891007}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: Butterfly_5
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -159,7 +159,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4843524078004380}
   - component: {fileID: 137994273813939342}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: Butterfly_wings
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -254,7 +254,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4976590796753256}
   - component: {fileID: 137029640605864270}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: Butterfly_body_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -348,7 +348,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4274043435709074}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: 1.R_end
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -379,7 +379,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4449199708852388}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: Armature
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -411,7 +411,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4171302324352520}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: 1.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -443,7 +443,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4924069992069322}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: 1.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -475,7 +475,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4804335755581122}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: body
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -509,7 +509,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4859405910565584}
   - component: {fileID: 137691775038549106}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: Butterfly_body_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}

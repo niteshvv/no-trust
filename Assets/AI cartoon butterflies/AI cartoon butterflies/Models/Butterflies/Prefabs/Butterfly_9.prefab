@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4337018845174230}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: Armature
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -41,7 +41,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4973735957771384}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: 1.R
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -73,7 +73,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4157131498291184}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: 1.L_end
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -108,7 +108,7 @@ GameObject:
   - component: {fileID: 205803894745539764}
   - component: {fileID: 135658129188665110}
   - component: {fileID: -1394739288957936951}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: Butterfly_9
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -222,7 +222,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4899013222321608}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: 1.R_end
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -254,7 +254,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4220048215556952}
   - component: {fileID: 137695749389020974}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: Butterfly_body_LOD0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -349,7 +349,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4800321435276750}
   - component: {fileID: 137608293252923524}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: Butterfly_body_LOD1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -443,7 +443,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4600121618011194}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: body
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -477,7 +477,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4319662284428298}
   - component: {fileID: 137145753959624440}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: Butterfly_wings
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -571,7 +571,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4988820848201338}
-  m_Layer: 2
+  m_Layer: 0
   m_Name: 1.L
   m_TagString: Untagged
   m_Icon: {fileID: 0}
