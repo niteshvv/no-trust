@@ -144,6 +144,6 @@ public class Butterfly : MonoBehaviour, IInteractable {
             manager.ButterflyCollected(color);
         }
         //Debug.Log("Butterfly collected!");
-        //Destroy(gameObject);
+        gameObject.SetActive(false);
     }
 }
