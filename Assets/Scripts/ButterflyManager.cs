@@ -49,6 +49,7 @@ public class ButterflyManager : MonoBehaviour
 
         Debug.Log("Girlfriend wants: " + currentColor);
         Debug.Log("Current count: " + currentCount + "/" + butterfliesNeeded);
+        CheckProgress();
     }
 
     public void ButterflyCollected(ButterflyColor color) {
