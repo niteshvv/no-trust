@@ -7,11 +7,14 @@ public class LevelTimer : MonoBehaviour
 
     [SerializeField] private TMP_Text timerText;
 
+    [SerializeField] private Color timerColor = new Color(1.0f, 0.90f, 0.70f);
+
     private float currentTime;
     private bool timerRunning;
 
     void Start()
     {
+        timerText.color = timerColor;
         currentTime = timeLimit;
         timerRunning = false;
     }

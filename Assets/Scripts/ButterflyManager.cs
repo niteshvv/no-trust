@@ -108,19 +108,19 @@ public class ButterflyManager : MonoBehaviour
 
         switch (currentColor) {
             case ButterflyColor.Blue:
-                butterflyCounter.color = Color.blue;
+                butterflyCounter.color = new Color(0.45f, 0.70f, 1.0f);
                 break;
 
             case ButterflyColor.Yellow:
-                butterflyCounter.color = Color.yellow;
+                butterflyCounter.color = new Color(1.0f, 0.85f, 0.40f);
                 break;
 
             case ButterflyColor.Red:
-                butterflyCounter.color = Color.red;
+                butterflyCounter.color = new Color(1.0f, 0.40f, 0.40f);
                 break;
 
             case ButterflyColor.White:
-                butterflyCounter.color = Color.white;
+                butterflyCounter.color = new Color(0.90f, 0.90f, 0.90f);
                 break;
         }
     }
