@@ -10852,9 +10852,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButterflyManager
   butterflyCollectSFX: {fileID: 8300000, guid: f7128bc133f0b624ab013bc42e40cd90, type: 3}
-  herVoiceSFX:
-  - {fileID: 8300000, guid: ddfe7b97c8e6af44d9c4680fc8b6d927, type: 3}
-  - {fileID: 8300000, guid: 017b75bdd7390de4dbb16f3ac37b2edf, type: 3}
+  herVoiceSFX: {fileID: 8300000, guid: ddfe7b97c8e6af44d9c4680fc8b6d927, type: 3}
   butterfliesNeeded: 5
 --- !u!4 &289498342
 Transform:
