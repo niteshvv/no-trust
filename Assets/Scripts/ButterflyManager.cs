@@ -2,6 +2,10 @@ using UnityEngine;
 
 public class ButterflyManager : MonoBehaviour
 {
+
+    private AudioSource audioSource;
+    [SerializeField] private AudioClip butterflyCollectSFX;
+    [SerializeField] private AudioClip[] herVoiceSFX;
     public enum ButterflyColor {
         Blue,
         Yellow,
@@ -17,6 +21,10 @@ public class ButterflyManager : MonoBehaviour
     private int switchAtCount;
 
     private int[] butterflyCounts = new int[4];
+
+    void Awake() {
+        audioSource = GetComponent<AudioSource>();
+    }
 
     void Start()
     {
@@ -42,6 +50,9 @@ public class ButterflyManager : MonoBehaviour
     }
 
     public void ButterflyCollected(ButterflyColor color) {
+
+        audioSource.PlayOneShot(butterflyCollectSFX);
+
         butterflyCounts[(int)color]++;
 
         if (color == currentColor) {
