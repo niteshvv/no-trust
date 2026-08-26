@@ -1,3 +1,4 @@
+using StarterAssets;
 using UnityEngine;
 
 public class Level1Intro : MonoBehaviour
@@ -5,13 +6,20 @@ public class Level1Intro : MonoBehaviour
     [SerializeField] private GameObject openingNarration;
     [SerializeField] private GameObject crosshair;
 
+    [SerializeField] private GameObject player;
+    private FirstPersonController playerController;
+
     void Start()
     {
+        playerController = player.GetComponent<FirstPersonController>();
+
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
 
         openingNarration.SetActive(true);
         crosshair.SetActive(false);
+
+        playerController.enabled = false;
     }
 
     public void StartLevel() {
@@ -20,11 +28,7 @@ public class Level1Intro : MonoBehaviour
 
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
-    }
 
-    // Update is called once per frame
-    void Update()
-    {
-        
+        playerController.enabled = true;
     }
 }
