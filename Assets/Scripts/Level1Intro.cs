@@ -9,19 +9,22 @@ public class Level1Intro : MonoBehaviour
     [SerializeField] private GameObject player;
     private FirstPersonController playerController;
 
+    private LevelTimer levelTimer;
+
     private bool isHidden = false;
 
     void Start()
     {
         playerController = player.GetComponent<FirstPersonController>();
+        levelTimer = FindAnyObjectByType<LevelTimer>();
 
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
 
         isHidden = false;
 
-        openingNarration.SetActive(true);
         crosshair.SetActive(false);
+        openingNarration.SetActive(true);
 
         playerController.enabled = false;
     }
@@ -36,6 +39,8 @@ public class Level1Intro : MonoBehaviour
         Cursor.visible = false;
 
         playerController.enabled = true;
+
+        levelTimer.StartTimer();
     }
 
     public bool getIsHidden() {

@@ -13,7 +13,7 @@ public class LevelTimer : MonoBehaviour
     void Start()
     {
         currentTime = timeLimit;
-        timerRunning = true;
+        timerRunning = false;
     }
 
    
@@ -45,5 +45,9 @@ public class LevelTimer : MonoBehaviour
 
     void TimeUp() {
         Debug.Log("TIME UP!");
+    }
+
+    public void StartTimer() {
+        timerRunning = true;
     }
 }
