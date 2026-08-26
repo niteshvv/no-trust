@@ -100,5 +100,23 @@ public class ButterflyManager : MonoBehaviour
             currentCount +
             "/" +
             butterfliesNeeded;
+
+        switch (currentColor) {
+            case ButterflyColor.Blue:
+                butterflyCounter.color = Color.blue;
+                break;
+
+            case ButterflyColor.Yellow:
+                butterflyCounter.color = Color.yellow;
+                break;
+
+            case ButterflyColor.Red:
+                butterflyCounter.color = Color.red;
+                break;
+
+            case ButterflyColor.White:
+                butterflyCounter.color = Color.white;
+                break;
+        }
     }
 }
