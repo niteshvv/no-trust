@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 
 public class ButterflyManager : MonoBehaviour
@@ -7,6 +8,8 @@ public class ButterflyManager : MonoBehaviour
     [SerializeField] private AudioClip butterflyCollectSFX;
     [SerializeField] private AudioClip herVoiceSFX;
     [SerializeField] private AudioClip thankSFX;
+
+    [SerializeField] private TMP_Text butterflyCounter;
     public enum ButterflyColor {
         Blue,
         Yellow,
@@ -47,6 +50,7 @@ public class ButterflyManager : MonoBehaviour
         currentColor = newColor;
 
         currentCount = butterflyCounts[(int)currentColor];
+        UpdateCounter();
 
         Debug.Log("Girlfriend wants: " + currentColor);
         Debug.Log("Current count: " + currentCount + "/" + butterfliesNeeded);
@@ -61,6 +65,7 @@ public class ButterflyManager : MonoBehaviour
 
         if (color == currentColor) {
             currentCount = butterflyCounts[(int)currentColor];
+            UpdateCounter();
 
             Debug.Log(
                 currentColor + " collected: " +
@@ -86,5 +91,14 @@ public class ButterflyManager : MonoBehaviour
             audioSource.PlayOneShot(thankSFX);
             Debug.Log("LEVEL COMPLETE!");
             }
+    }
+
+    void UpdateCounter() {
+        butterflyCounter.text =
+            currentColor.ToString() +
+            " " +
+            currentCount +
+            "/" +
+            butterfliesNeeded;
     }
 }
