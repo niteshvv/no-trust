@@ -13,6 +13,8 @@ public class ButterflyManager : MonoBehaviour
 
     [SerializeField] private TMP_Text butterflyCounter;
     [SerializeField] private TMP_Text girlfriendSubtitle;
+
+    [SerializeField] private LevelFade levelFade;
     public enum ButterflyColor {
         Blue,
         Yellow,
@@ -177,10 +179,9 @@ public class ButterflyManager : MonoBehaviour
             timer.StopTimer();
         }
 
-        LevelFade fade = FindAnyObjectByType<LevelFade>();
-
-        if (fade != null) {
-            StartCoroutine(WinSequence(fade));
+        if (levelFade != null) {
+            levelFade.gameObject.SetActive(true);
+            StartCoroutine(WinSequence(levelFade));
         }
     }
 

@@ -10914,6 +10914,7 @@ MonoBehaviour:
   thankSFX: {fileID: 8300000, guid: 12f0e41a9a2267d41961b9268a83be52, type: 3}
   butterflyCounter: {fileID: 2121502604}
   girlfriendSubtitle: {fileID: 292112092}
+  levelFade: {fileID: 1873627159}
   butterfliesNeeded: 5
   subtitleColor: {r: 1, g: 0.75, b: 0.85, a: 1}
 --- !u!4 &289498342
