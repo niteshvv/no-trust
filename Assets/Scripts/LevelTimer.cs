@@ -1,8 +1,11 @@
+using TMPro;
 using UnityEngine;
 
 public class LevelTimer : MonoBehaviour
 {
     [SerializeField] private float timeLimit = 60f;
+
+    [SerializeField] private TMP_Text timerText;
 
     private float currentTime;
     private bool timerRunning;
@@ -25,8 +28,19 @@ public class LevelTimer : MonoBehaviour
             currentTime = 0f;
             timerRunning = false;
 
+            UpdateTimerText();
             TimeUp();
+            return;
         }
+
+        UpdateTimerText();
+    }
+
+    void UpdateTimerText() {
+        int minutes = Mathf.FloorToInt(currentTime / 60f);
+        int seconds = Mathf.FloorToInt(currentTime % 60f);
+
+        timerText.text = minutes + ":" + seconds.ToString("00");
     }
 
     void TimeUp() {
