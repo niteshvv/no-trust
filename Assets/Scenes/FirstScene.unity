@@ -35909,7 +35909,7 @@ MonoBehaviour:
   timerText: {fileID: 1335987551}
   timerColor: {r: 1, g: 0.9, b: 0.7, a: 1}
   playerController: {fileID: 1318754120}
-  interactionScript: {fileID: 0}
+  interactionScript: {fileID: 1318754115}
   levelFade: {fileID: 1873627159}
 --- !u!4 &898902269
 Transform:
@@ -53301,6 +53301,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerInteraction
   playerCamera: {fileID: 330585545}
   interactDistance: 1.5
+  canInteract: 1
 --- !u!114 &1318754120 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 8616685848737228371, guid: c5efc39a8aaf6e64ea40e9ad573e9b47, type: 3}

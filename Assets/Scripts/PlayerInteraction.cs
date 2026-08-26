@@ -7,6 +7,8 @@ public class PlayerInteraction : MonoBehaviour
     [SerializeField] private float interactDistance = 5f;
     private StarterAssets_input inputActions;
 
+    public bool canInteract = true;
+
     void Awake() {
         Application.targetFrameRate = 60; //TODO: remove before export
         inputActions = new StarterAssets_input();
@@ -22,7 +24,7 @@ public class PlayerInteraction : MonoBehaviour
 
     void Update()
     {
-        if (inputActions.Player.Interact.WasPressedThisFrame()) {
+        if (canInteract && inputActions.Player.Interact.WasPressedThisFrame()) {
             TryInteract();
         }
     }

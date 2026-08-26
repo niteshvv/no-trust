@@ -1,5 +1,7 @@
 using TMPro;
 using UnityEngine;
+using System.Collections;
+using UnityEngine.SceneManagement;
 
 public class ButterflyManager : MonoBehaviour
 {
@@ -94,8 +96,8 @@ public class ButterflyManager : MonoBehaviour
         
         else if (currentCount >= butterfliesNeeded) {
             audioSource.PlayOneShot(thankSFX);
-            Debug.Log("LEVEL COMPLETE!");
-            }
+            WinLevel();
+        }
     }
 
     void UpdateCounter() {
@@ -164,5 +166,29 @@ public class ButterflyManager : MonoBehaviour
 
     public void ShowSubtitleAfterPause() {
         girlfriendSubtitle.gameObject.SetActive(true);
+    }
+
+    void WinLevel() {
+        Debug.Log("LEVEL COMPLETE!");
+
+        LevelTimer timer = FindAnyObjectByType<LevelTimer>();
+
+        if (timer != null) {
+            timer.StopTimer();
+        }
+
+        LevelFade fade = FindAnyObjectByType<LevelFade>();
+
+        if (fade != null) {
+            StartCoroutine(WinSequence(fade));
+        }
+    }
+
+    IEnumerator WinSequence(LevelFade fade) {
+        yield return StartCoroutine(fade.FadeToBlack());
+
+        UnityEngine.SceneManagement.SceneManager.LoadScene(
+            UnityEngine.SceneManagement.SceneManager.GetActiveScene().buildIndex + 1
+        );
     }
 }

@@ -13,7 +13,7 @@ public class LevelTimer : MonoBehaviour
     [SerializeField] private Color timerColor = new Color(1.0f, 0.90f, 0.70f);
 
     [SerializeField] private FirstPersonController playerController;
-    [SerializeField] private MonoBehaviour interactionScript;
+    [SerializeField] private PlayerInteraction interactionScript;
     [SerializeField] private LevelFade levelFade;
 
     private float currentTime;
@@ -59,6 +59,7 @@ public class LevelTimer : MonoBehaviour
 
     void TimeUp() {
         playerController.enabled = false;
+        interactionScript.canInteract = false;
         levelFade.gameObject.SetActive(true);
         StartCoroutine(HandleTimeUp());
     }
@@ -73,5 +74,9 @@ public class LevelTimer : MonoBehaviour
 
     public void StartTimer() {
         timerRunning = true;
+    }
+
+    public void StopTimer() {
+        timerRunning = false;
     }
 }
