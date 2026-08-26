@@ -40,8 +40,6 @@ public class ButterflyManager : MonoBehaviour
 
     void ChooseNewColor() {
 
-        audioSource.PlayOneShot(herVoiceSFX);
-
         ButterflyColor newColor;
 
         do {
@@ -128,13 +126,14 @@ public class ButterflyManager : MonoBehaviour
     }
 
     void UpdateSubtitle() {
+        audioSource.PlayOneShot(herVoiceSFX);
 
         girlfriendSubtitle.color = subtitleColor;
 
         girlfriendSubtitle.text =
-            "Her: Can you catch five " +
-            currentColor.ToString().ToLower() +
-            " butterflies for me?";
+            "Her: Can you get me five butterflies? " +
+            currentColor.ToString() +
+            " ones.";
     }
 
     public void ShowFirstRequest() {
@@ -142,6 +141,10 @@ public class ButterflyManager : MonoBehaviour
     }
 
     public void ShowColorChange() {
+
+        if (currentCount < butterfliesNeeded) {
+            audioSource.PlayOneShot(herVoiceSFX);
+        }
 
         girlfriendSubtitle.color = subtitleColor;
 
