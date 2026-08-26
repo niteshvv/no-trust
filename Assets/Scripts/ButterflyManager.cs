@@ -10,6 +10,7 @@ public class ButterflyManager : MonoBehaviour
     [SerializeField] private AudioClip thankSFX;
 
     [SerializeField] private TMP_Text butterflyCounter;
+    [SerializeField] private TMP_Text girlfriendSubtitle;
     public enum ButterflyColor {
         Blue,
         Yellow,
@@ -51,6 +52,7 @@ public class ButterflyManager : MonoBehaviour
 
         currentCount = butterflyCounts[(int)currentColor];
         UpdateCounter();
+        UpdateSubtitle();
 
         Debug.Log("Girlfriend wants: " + currentColor);
         Debug.Log("Current count: " + currentCount + "/" + butterfliesNeeded);
@@ -118,5 +120,12 @@ public class ButterflyManager : MonoBehaviour
                 butterflyCounter.color = Color.white;
                 break;
         }
+    }
+
+    void UpdateSubtitle() {
+        girlfriendSubtitle.text =
+            "Her: Can you catch five " +
+            currentColor.ToString().ToLower() +
+            " butterflies for me?";
     }
 }
