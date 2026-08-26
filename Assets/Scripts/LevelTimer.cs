@@ -27,6 +27,10 @@ public class LevelTimer : MonoBehaviour
 
         currentTime -= Time.deltaTime;
 
+        if (currentTime <= 30f && currentTime > 0f) {
+            timerText.color = Color.softRed;
+            timerText.fontSize = 48f;
+        }
         if (currentTime <= 0f) {
             currentTime = 0f;
             timerRunning = false;
