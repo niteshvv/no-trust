@@ -76402,7 +76402,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelFade
   fadeOverlay: {fileID: 1873627157}
-  fadeDuration: 2
+  fadeDuration: 3
   postProcessVolume: {fileID: 832575518}
 --- !u!1 &1875223361
 GameObject:
