@@ -157,4 +157,12 @@ public class ButterflyManager : MonoBehaviour
     void HideSubtitle() {
         girlfriendSubtitle.text = "";
     }
+
+    public void HideSubtitleForPause() {
+        girlfriendSubtitle.gameObject.SetActive(false);
+    }
+
+    public void ShowSubtitleAfterPause() {
+        girlfriendSubtitle.gameObject.SetActive(true);
+    }
 }

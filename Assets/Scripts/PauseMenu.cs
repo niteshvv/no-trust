@@ -16,6 +16,8 @@ public class PauseMenu : MonoBehaviour
     [SerializeField] private GameObject player;
     private FirstPersonController playerController;
 
+    private ButterflyManager butterflyManager;
+
     void Awake() {
         inputActions = new StarterAssets_input();
     }
@@ -30,6 +32,7 @@ public class PauseMenu : MonoBehaviour
 
     void Start() {
         playerController = player.GetComponent<FirstPersonController>();
+        butterflyManager = FindAnyObjectByType<ButterflyManager>();
         pauseMenu.SetActive(false);
     }
 
@@ -48,9 +51,11 @@ public class PauseMenu : MonoBehaviour
             crosshair.SetActive(false);
             pauseMenu.SetActive(true);
             playerController.enabled = false;
+            butterflyManager.HideSubtitleForPause();
             Time.timeScale = 0f;
         } else {
             Time.timeScale = 1f;
+            butterflyManager.ShowSubtitleAfterPause();
             crosshair.SetActive(true);
             Cursor.lockState = CursorLockMode.Locked;
             Cursor.visible = false;
