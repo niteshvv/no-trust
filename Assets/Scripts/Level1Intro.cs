@@ -9,6 +9,8 @@ public class Level1Intro : MonoBehaviour
     [SerializeField] private GameObject player;
     private FirstPersonController playerController;
 
+    private ButterflyManager butterflyManager;
+
     private LevelTimer levelTimer;
 
     private bool isHidden = false;
@@ -17,6 +19,7 @@ public class Level1Intro : MonoBehaviour
     {
         playerController = player.GetComponent<FirstPersonController>();
         levelTimer = FindAnyObjectByType<LevelTimer>();
+        butterflyManager = FindAnyObjectByType<ButterflyManager>();
 
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
@@ -41,6 +44,7 @@ public class Level1Intro : MonoBehaviour
         playerController.enabled = true;
 
         levelTimer.StartTimer();
+        butterflyManager.ShowFirstRequest();
     }
 
     public bool getIsHidden() {

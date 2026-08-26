@@ -19,6 +19,7 @@ public class ButterflyManager : MonoBehaviour
     }
 
     [SerializeField] private int butterfliesNeeded = 5;
+    [SerializeField] private Color subtitleColor = new Color(1f, 0.75f, 0.85f);
 
     private ButterflyColor currentColor;
     private int currentCount;
@@ -52,7 +53,6 @@ public class ButterflyManager : MonoBehaviour
 
         currentCount = butterflyCounts[(int)currentColor];
         UpdateCounter();
-        UpdateSubtitle();
 
         Debug.Log("Girlfriend wants: " + currentColor);
         Debug.Log("Current count: " + currentCount + "/" + butterfliesNeeded);
@@ -69,6 +69,10 @@ public class ButterflyManager : MonoBehaviour
             currentCount = butterflyCounts[(int)currentColor];
             UpdateCounter();
 
+            if (currentCount >= 1) {
+                HideSubtitle();
+            }
+
             Debug.Log(
                 currentColor + " collected: " +
                 currentCount + "/" + butterfliesNeeded
@@ -82,12 +86,13 @@ public class ButterflyManager : MonoBehaviour
         
         if (colorChangeCount < 2 && currentCount >= switchAtCount && currentCount < butterfliesNeeded) {
 
-                colorChangeCount++;
+            colorChangeCount++;
 
-                switchAtCount = Random.Range(3, 5);
+            switchAtCount = Random.Range(3, 5);
 
-                ChooseNewColor();
-            }
+            ChooseNewColor();
+            ShowColorChange();
+        }
         
         else if (currentCount >= butterfliesNeeded) {
             audioSource.PlayOneShot(thankSFX);
@@ -123,9 +128,30 @@ public class ButterflyManager : MonoBehaviour
     }
 
     void UpdateSubtitle() {
+
+        girlfriendSubtitle.color = subtitleColor;
+
         girlfriendSubtitle.text =
             "Her: Can you catch five " +
             currentColor.ToString().ToLower() +
             " butterflies for me?";
+    }
+
+    public void ShowFirstRequest() {
+        UpdateSubtitle();
+    }
+
+    public void ShowColorChange() {
+
+        girlfriendSubtitle.color = subtitleColor;
+
+        girlfriendSubtitle.text =
+            "Her: " +
+            currentColor.ToString() +
+            " is what I asked for.";
+    }
+
+    void HideSubtitle() {
+        girlfriendSubtitle.text = "";
     }
 }
