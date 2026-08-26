@@ -1,5 +1,8 @@
+using StarterAssets;
 using TMPro;
 using UnityEngine;
+using System.Collections;
+using UnityEngine.SceneManagement;
 
 public class LevelTimer : MonoBehaviour
 {
@@ -8,6 +11,10 @@ public class LevelTimer : MonoBehaviour
     [SerializeField] private TMP_Text timerText;
 
     [SerializeField] private Color timerColor = new Color(1.0f, 0.90f, 0.70f);
+
+    [SerializeField] private FirstPersonController playerController;
+    [SerializeField] private MonoBehaviour interactionScript;
+    [SerializeField] private LevelFade levelFade;
 
     private float currentTime;
     private bool timerRunning;
@@ -51,7 +58,17 @@ public class LevelTimer : MonoBehaviour
     }
 
     void TimeUp() {
-        Debug.Log("TIME UP!");
+        playerController.enabled = false;
+        levelFade.gameObject.SetActive(true);
+        StartCoroutine(HandleTimeUp());
+    }
+
+    IEnumerator HandleTimeUp() {
+        yield return StartCoroutine(levelFade.FadeToGrayscaleAndBlack());
+
+        UnityEngine.SceneManagement.SceneManager.LoadScene(
+            UnityEngine.SceneManagement.SceneManager.GetActiveScene().buildIndex
+        );
     }
 
     public void StartTimer() {

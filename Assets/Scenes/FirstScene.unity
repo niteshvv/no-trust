@@ -31967,7 +31967,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_IsGlobal: 1
-  priority: 0
+  priority: 10
   blendDistance: 0
   weight: 1
   sharedProfile: {fileID: 11400000, guid: 10fc4df2da32a41aaa32d77bc913491c, type: 2}
@@ -35908,6 +35908,9 @@ MonoBehaviour:
   timeLimit: 180
   timerText: {fileID: 1335987551}
   timerColor: {r: 1, g: 0.9, b: 0.7, a: 1}
+  playerController: {fileID: 1318754120}
+  interactionScript: {fileID: 0}
+  levelFade: {fileID: 1873627159}
 --- !u!4 &898902269
 Transform:
   m_ObjectHideFlags: 0
@@ -53298,6 +53301,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerInteraction
   playerCamera: {fileID: 330585545}
   interactDistance: 1.5
+--- !u!114 &1318754120 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8616685848737228371, guid: c5efc39a8aaf6e64ea40e9ad573e9b47, type: 3}
+  m_PrefabInstance: {fileID: 213857989}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1318754107}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55919ac34a26952479f3fc91f777b2fa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1319624997
 GameObject:
   m_ObjectHideFlags: 0
@@ -76308,6 +76322,7 @@ GameObject:
   - component: {fileID: 1873627156}
   - component: {fileID: 1873627158}
   - component: {fileID: 1873627157}
+  - component: {fileID: 1873627159}
   m_Layer: 5
   m_Name: FadeOverlay
   m_TagString: Untagged
@@ -76372,6 +76387,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1873627155}
   m_CullTransparentMesh: 1
+--- !u!114 &1873627159
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1873627155}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4445fa2c1ef497f47be9d0124ac952c5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LevelFade
+  fadeOverlay: {fileID: 1873627157}
+  fadeDuration: 2
+  postProcessVolume: {fileID: 832575518}
 --- !u!1 &1875223361
 GameObject:
   m_ObjectHideFlags: 0
