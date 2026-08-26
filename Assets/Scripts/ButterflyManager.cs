@@ -6,6 +6,7 @@ public class ButterflyManager : MonoBehaviour
     private AudioSource audioSource;
     [SerializeField] private AudioClip butterflyCollectSFX;
     [SerializeField] private AudioClip herVoiceSFX;
+    [SerializeField] private AudioClip thankSFX;
     public enum ButterflyColor {
         Blue,
         Yellow,
@@ -73,6 +74,7 @@ public class ButterflyManager : MonoBehaviour
     void CheckProgress() {
         
         if (colorChangeCount < 2 && currentCount >= switchAtCount && currentCount < butterfliesNeeded) {
+
                 colorChangeCount++;
 
                 switchAtCount = Random.Range(3, 5);
@@ -81,7 +83,8 @@ public class ButterflyManager : MonoBehaviour
             }
         
         else if (currentCount >= butterfliesNeeded) {
-                Debug.Log("LEVEL COMPLETE!");
+            audioSource.PlayOneShot(thankSFX);
+            Debug.Log("LEVEL COMPLETE!");
             }
     }
 }
