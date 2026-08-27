@@ -2,6 +2,7 @@ using System;
 using StarterAssets;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 public class PauseMenu : MonoBehaviour
 {
@@ -62,5 +63,14 @@ public class PauseMenu : MonoBehaviour
             pauseMenu.SetActive(false);
             playerController.enabled = true;
         }
+    }
+
+    public void MainMenu() {
+        Time.timeScale = 1f;
+        crosshair.SetActive(true);
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
+        playerController.enabled = true;
+        SceneManager.LoadScene("MainMenu");
     }
 }
