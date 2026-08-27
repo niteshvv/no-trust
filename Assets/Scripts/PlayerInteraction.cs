@@ -10,6 +10,7 @@ public class PlayerInteraction : MonoBehaviour
     public bool canInteract = true;
 
     void Awake() {
+        Application.targetFrameRate = 60;
         inputActions = new StarterAssets_input();
     }
 
