@@ -1516,6 +1516,7 @@ PrefabInstance:
     - {fileID: 6254269643088676401, guid: c9ba6093c4512f0418cd085ba14d429a, type: 3}
     - {fileID: 7233840773938299947, guid: c9ba6093c4512f0418cd085ba14d429a, type: 3}
     - {fileID: 6068690171820535210, guid: c9ba6093c4512f0418cd085ba14d429a, type: 3}
+    - {fileID: 5045660800806628347, guid: c9ba6093c4512f0418cd085ba14d429a, type: 3}
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 8344989113737721771, guid: c9ba6093c4512f0418cd085ba14d429a, type: 3}
       insertIndex: 6
