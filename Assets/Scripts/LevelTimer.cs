@@ -15,15 +15,23 @@ public class LevelTimer : MonoBehaviour
     [SerializeField] private FirstPersonController playerController;
     [SerializeField] private PlayerInteraction interactionScript;
     [SerializeField] private LevelFade levelFade;
+    [SerializeField] private AudioClip chimeSFX;
+
+    private AudioSource audioSource;
 
     private float currentTime;
     private bool timerRunning;
+    private bool timerSound;
 
+    void Awake() {
+        audioSource = GetComponent<AudioSource>();
+    }
     void Start()
     {
         timerText.color = timerColor;
         currentTime = timeLimit;
         timerRunning = false;
+        timerSound = false;
     }
 
    
@@ -35,6 +43,12 @@ public class LevelTimer : MonoBehaviour
         currentTime -= Time.deltaTime;
 
         if (currentTime <= 30f && currentTime > 0f) {
+
+            if (!timerSound) {
+                audioSource.PlayOneShot(chimeSFX);
+                timerSound = true;
+            }
+
             timerText.color = Color.softRed;
             timerText.fontSize = 48f;
         }
