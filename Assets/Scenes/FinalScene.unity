@@ -129,6 +129,7 @@ GameObject:
   m_Component:
   - component: {fileID: 231023100}
   - component: {fileID: 231023101}
+  - component: {fileID: 231023102}
   m_Layer: 0
   m_Name: CoffeeCups
   m_TagString: Untagged
@@ -172,6 +173,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.5, y: 0.25, z: 0.5}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &231023102
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 231023099}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e7815e3412f71242bf1ae2c2e0113c7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ApartmentInteractable
 --- !u!1001 &231471166
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -306,6 +319,7 @@ GameObject:
   m_Component:
   - component: {fileID: 306115093}
   - component: {fileID: 306115094}
+  - component: {fileID: 306115095}
   m_Layer: 0
   m_Name: Laptop
   m_TagString: Untagged
@@ -350,6 +364,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.3413104, y: 0.23641449, z: 0.21246044}
   m_Center: {x: 0.00096973777, y: 0.1165265, z: 0.0000333786}
+--- !u!114 &306115095
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 306115092}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e7815e3412f71242bf1ae2c2e0113c7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ApartmentInteractable
 --- !u!1001 &459659477
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -422,6 +448,7 @@ GameObject:
   m_Component:
   - component: {fileID: 746405532}
   - component: {fileID: 746405531}
+  - component: {fileID: 746405533}
   m_Layer: 0
   m_Name: StickyNote
   m_TagString: Untagged
@@ -465,6 +492,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1092589657}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &746405533
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 746405530}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e7815e3412f71242bf1ae2c2e0113c7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ApartmentInteractable
 --- !u!1 &1092589656
 GameObject:
   m_ObjectHideFlags: 0
@@ -511,6 +550,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1136371992}
   - component: {fileID: 1136371991}
+  - component: {fileID: 1136371993}
   m_Layer: 0
   m_Name: TableForTwo
   m_TagString: Untagged
@@ -554,6 +594,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1092589657}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1136371993
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1136371990}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e7815e3412f71242bf1ae2c2e0113c7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ApartmentInteractable
 --- !u!1001 &1297368493
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -760,6 +812,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 868325209821286083, guid: f0c5f8efaf03be74db28042ef1239322, type: 3}
+      propertyPath: interactDistance
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: 1493700769569811886, guid: f0c5f8efaf03be74db28042ef1239322, type: 3}
       propertyPath: m_LocalPosition.x
       value: 8.06
@@ -1394,6 +1450,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2064765900}
   - component: {fileID: 2064765901}
+  - component: {fileID: 2064765902}
   m_Layer: 0
   m_Name: Photo
   m_TagString: Untagged
@@ -1410,7 +1467,7 @@ Transform:
   m_GameObject: {fileID: 2064765899}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -4.461, y: -0.957, z: -12.602}
+  m_LocalPosition: {x: -4.487, y: -0.957, z: -12.602}
   m_LocalScale: {x: 0.006, y: 0.006, z: 0.006}
   m_ConstrainProportionsScale: 1
   m_Children:
@@ -1436,8 +1493,20 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 30.000002, y: 55, z: 30.000002}
-  m_Center: {x: 9.410466, y: 12, z: 0.7054359}
+  m_Size: {x: 59.187256, y: 90.41697, z: 30.000002}
+  m_Center: {x: 25.842985, y: 29.708357, z: 0.7054359}
+--- !u!114 &2064765902
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2064765899}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e7815e3412f71242bf1ae2c2e0113c7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ApartmentInteractable
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
