@@ -185,6 +185,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9e7815e3412f71242bf1ae2c2e0113c7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ApartmentInteractable
+  interactionText: 
 --- !u!1001 &231471166
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -406,6 +407,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9e7815e3412f71242bf1ae2c2e0113c7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ApartmentInteractable
+  interactionText: 
 --- !u!1001 &459659477
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -538,6 +540,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9e7815e3412f71242bf1ae2c2e0113c7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ApartmentInteractable
+  interactionText: 
 --- !u!1 &1092589656
 GameObject:
   m_ObjectHideFlags: 0
@@ -641,6 +644,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9e7815e3412f71242bf1ae2c2e0113c7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ApartmentInteractable
+  interactionText: 
 --- !u!1001 &1297368493
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -857,6 +861,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 530925012429534948, guid: f0c5f8efaf03be74db28042ef1239322, type: 3}
+      propertyPath: JumpHeight
+      value: 0.25
+      objectReference: {fileID: 0}
     - target: {fileID: 868325209821286083, guid: f0c5f8efaf03be74db28042ef1239322, type: 3}
       propertyPath: interactDistance
       value: 1.5
@@ -1584,6 +1592,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9e7815e3412f71242bf1ae2c2e0113c7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ApartmentInteractable
+  interactionText: 
 --- !u!1 &2114569918 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -4081694583634500442, guid: 178c7d3b10c1fcc43ba148ffc6ca66b4, type: 3}
