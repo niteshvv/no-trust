@@ -948,11 +948,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2409633684980043966, guid: 0b52c1650bb0ed94889aed513869262f, type: 3}
       propertyPath: m_text
-      value: Second Narration
+      value: 'You went for a '
       objectReference: {fileID: 0}
     - target: {fileID: 3510510157124164467, guid: 0b52c1650bb0ed94889aed513869262f, type: 3}
       propertyPath: m_text
-      value: Continue Text
+      value: 'Live '
       objectReference: {fileID: 0}
     - target: {fileID: 3749388179250551003, guid: 0b52c1650bb0ed94889aed513869262f, type: 3}
       propertyPath: m_Name
@@ -1231,11 +1231,13 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2409633684980043966, guid: 0b52c1650bb0ed94889aed513869262f, type: 3}
       propertyPath: m_text
-      value: First Narration
+      value: "As the days passed, you both fell deeply and hopelessly in love.\n\n\nAnd
+        a few years later, you finally got married.\n\n\n\n\"I\u2019m so lucky to
+        have you\" she still said.\n"
       objectReference: {fileID: 0}
     - target: {fileID: 3510510157124164467, guid: 0b52c1650bb0ed94889aed513869262f, type: 3}
       propertyPath: m_text
-      value: Continue Text
+      value: Live happily ever after
       objectReference: {fileID: 0}
     - target: {fileID: 3749388179250551003, guid: 0b52c1650bb0ed94889aed513869262f, type: 3}
       propertyPath: m_Name
