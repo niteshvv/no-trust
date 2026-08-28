@@ -322,7 +322,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9e7815e3412f71242bf1ae2c2e0113c7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ApartmentInteractable
-  interactionText: What the hail!
+  interactionText: Someone had coffee with her
   finalLevelManager: {fileID: 2121050141}
   clueSubtitle: {fileID: 167481646}
 --- !u!1001 &231471166
@@ -546,7 +546,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9e7815e3412f71242bf1ae2c2e0113c7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ApartmentInteractable
-  interactionText: What the hail!
+  interactionText: 'DM to Juan: "I wish he wouldn''t come back so soon."'
   finalLevelManager: {fileID: 2121050141}
   clueSubtitle: {fileID: 167481646}
 --- !u!1001 &459659477
@@ -694,7 +694,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Clues Found: 0/5'
+  m_text: Suspicious things 0/5
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -840,7 +840,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9e7815e3412f71242bf1ae2c2e0113c7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ApartmentInteractable
-  interactionText: What the hail!
+  interactionText: 'Sticky note says: "Reserved for Juan :)"'
   finalLevelManager: {fileID: 2121050141}
   clueSubtitle: {fileID: 167481646}
 --- !u!114 &877506154 stripped
@@ -962,7 +962,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9e7815e3412f71242bf1ae2c2e0113c7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ApartmentInteractable
-  interactionText: What the hail!
+  interactionText: The table was set for two
   finalLevelManager: {fileID: 2121050141}
   clueSubtitle: {fileID: 167481646}
 --- !u!114 &1151451975 stripped
@@ -1669,7 +1669,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3824996263070004203, guid: cbc1a345eeae3414984dbf8130ec0ec6, type: 3}
       propertyPath: fadeDuration
-      value: 5
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 3824996263070004203, guid: cbc1a345eeae3414984dbf8130ec0ec6, type: 3}
       propertyPath: postProcessVolume
@@ -1704,6 +1704,10 @@ PrefabInstance:
       propertyPath: JumpHeight
       value: 0.25
       objectReference: {fileID: 0}
+    - target: {fileID: 868325209821286083, guid: f0c5f8efaf03be74db28042ef1239322, type: 3}
+      propertyPath: clueSubtitle
+      value: 
+      objectReference: {fileID: 167481646}
     - target: {fileID: 868325209821286083, guid: f0c5f8efaf03be74db28042ef1239322, type: 3}
       propertyPath: interactDistance
       value: 1.5
@@ -2104,6 +2108,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 0}
     - target: {fileID: 4952953546438651377, guid: 0f2df3b3f040124479908a6856218ff9, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5159819784724616331, guid: 0f2df3b3f040124479908a6856218ff9, type: 3}
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
@@ -2560,7 +2568,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9e7815e3412f71242bf1ae2c2e0113c7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ApartmentInteractable
-  interactionText: What the hail!
+  interactionText: A picture of her with another man. It was taken in your bedroom.
   finalLevelManager: {fileID: 2121050141}
   clueSubtitle: {fileID: 167481646}
 --- !u!1 &2114569918 stripped

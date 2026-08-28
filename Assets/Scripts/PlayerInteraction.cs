@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -6,6 +7,8 @@ public class PlayerInteraction : MonoBehaviour
     [SerializeField] private Camera playerCamera;
     [SerializeField] private float interactDistance = 5f;
     private StarterAssets_input inputActions;
+
+    [SerializeField] private TMP_Text clueSubtitle;
 
     public bool canInteract = true;
 
@@ -46,7 +49,13 @@ public class PlayerInteraction : MonoBehaviour
 
             if (interactable != null) {
                 interactable.Interact();
+            } else {
+                if (clueSubtitle != null)
+                    clueSubtitle.text = "";
             }
+        } else {
+            if (clueSubtitle != null)
+                clueSubtitle.text = "";
         }
     }
 }

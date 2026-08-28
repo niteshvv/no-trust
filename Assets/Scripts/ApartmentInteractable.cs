@@ -11,14 +11,13 @@ public class ApartmentInteractable : MonoBehaviour, IInteractable {
 
     private bool alreadyInteracted = false;
     public void Interact() {
+
+        clueSubtitle.text = interactionText;
+
         if (alreadyInteracted)
             return;
 
         alreadyInteracted = true;
-
-        Debug.Log(interactionText);
-
-        clueSubtitle.text = interactionText;
 
         finalLevelManager.ClueFound();
     }
