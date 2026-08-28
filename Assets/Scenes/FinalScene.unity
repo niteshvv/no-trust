@@ -171,8 +171,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.5, y: 0.25, z: 0.5}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 0.5, y: 0.12036818, z: 0.5}
+  m_Center: {x: 0, y: -0.06481591, z: 0}
 --- !u!114 &231023102
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -235,6 +235,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2286086757218559792, guid: 1bcce16b75a9f754580237176bc41924, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3457144009434831296, guid: 1bcce16b75a9f754580237176bc41924, type: 3}
+      propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
@@ -428,6 +432,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SM_Bottles_02
       objectReference: {fileID: 0}
+    - target: {fileID: 7401361152527650964, guid: 59aa88d27e90f924aa18954004c640c1, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -577,8 +585,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1.1091135, y: 0.28852594, z: 1.5299826}
-  m_Center: {x: -0.0061495304, y: 0.08579233, z: 0.05232191}
+  m_Size: {x: 1.1091135, y: 0.035676494, z: 1.5299826}
+  m_Center: {x: -0.0061495304, y: -0.04063239, z: 0.05232191}
 --- !u!4 &1136371992
 Transform:
   m_ObjectHideFlags: 0
@@ -656,6 +664,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2286086757218559792, guid: 1bcce16b75a9f754580237176bc41924, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3457144009434831296, guid: 1bcce16b75a9f754580237176bc41924, type: 3}
+      propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
@@ -814,7 +826,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 868325209821286083, guid: f0c5f8efaf03be74db28042ef1239322, type: 3}
       propertyPath: interactDistance
-      value: 3
+      value: 1.5
       objectReference: {fileID: 0}
     - target: {fileID: 1493700769569811886, guid: f0c5f8efaf03be74db28042ef1239322, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1002,9 +1014,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 11951131432415514, guid: 0f2df3b3f040124479908a6856218ff9, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 837083944428060508, guid: 0f2df3b3f040124479908a6856218ff9, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1573685539758993472, guid: 0f2df3b3f040124479908a6856218ff9, type: 3}
       propertyPath: m_LODs.Array.data[1].renderers.Array.data[0].renderer
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 2033709119797806709, guid: 0f2df3b3f040124479908a6856218ff9, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3873922298779056407, guid: 0f2df3b3f040124479908a6856218ff9, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3941356196446390089, guid: 0f2df3b3f040124479908a6856218ff9, type: 3}
       propertyPath: m_LODs.Array.data[1].renderers.Array.data[0].renderer
@@ -1066,9 +1094,25 @@ PrefabInstance:
       propertyPath: m_LODs.Array.data[0].renderers.Array.data[0].renderer
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 4952953546438651377, guid: 0f2df3b3f040124479908a6856218ff9, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5192084192198497335, guid: 0f2df3b3f040124479908a6856218ff9, type: 3}
       propertyPath: m_Name
       value: House_Final
+      objectReference: {fileID: 0}
+    - target: {fileID: 5630747946955208985, guid: 0f2df3b3f040124479908a6856218ff9, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6057695991004712481, guid: 0f2df3b3f040124479908a6856218ff9, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6652771433060462926, guid: 0f2df3b3f040124479908a6856218ff9, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7704221822646574855, guid: 0f2df3b3f040124479908a6856218ff9, type: 3}
       propertyPath: m_LocalPosition.x
