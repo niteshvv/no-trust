@@ -21,4 +21,12 @@ public class ApartmentInteractable : MonoBehaviour, IInteractable {
 
         finalLevelManager.ClueFound();
     }
+
+    public void HideSubtitleForPause() {
+        clueSubtitle.gameObject.SetActive(false);
+    }
+
+    public void ShowSubtitleAfterPause() {
+        clueSubtitle.gameObject.SetActive(true);
+    }
 }
