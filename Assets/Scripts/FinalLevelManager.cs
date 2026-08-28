@@ -13,7 +13,7 @@ public class FinalLevelManager : MonoBehaviour
     public void ClueFound() {
         cluesFound++;
 
-        clueCounter.text = "Clues found: " + cluesFound + "/" + totalClues;
+        clueCounter.text = "Suspicious things " + cluesFound + "/" + totalClues;
 
         Debug.Log("Clue found: " + cluesFound + "/" + totalClues);
 
