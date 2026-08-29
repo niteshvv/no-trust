@@ -85888,7 +85888,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 530925012429534948, guid: f0c5f8efaf03be74db28042ef1239322, type: 3}
       propertyPath: RotationSpeed
-      value: 1
+      value: 1.5
       objectReference: {fileID: 0}
     - target: {fileID: 1493700769569811886, guid: f0c5f8efaf03be74db28042ef1239322, type: 3}
       propertyPath: m_LocalPosition.x
