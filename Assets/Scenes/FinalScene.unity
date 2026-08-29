@@ -374,7 +374,7 @@ PrefabInstance:
       objectReference: {fileID: 226171994}
     - target: {fileID: 7682875089643457629, guid: 0b52c1650bb0ed94889aed513869262f, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: StartLevel
+      value: NextNarration
       objectReference: {fileID: 0}
     - target: {fileID: 7682875089643457629, guid: 0b52c1650bb0ed94889aed513869262f, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
@@ -411,7 +411,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1e116dba0c55c364db737ca5c3e42044, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FinalLevelIntro1
-  openingNarration2: {fileID: 226171993}
+  openingNarration1: {fileID: 226171993}
+  openingNarration2: {fileID: 770338176}
   crosshair: {fileID: 510211248}
   player: {fileID: 1404608486}
 --- !u!1 &231023099
@@ -1124,7 +1125,7 @@ PrefabInstance:
       propertyPath: m_text
       value: "On your way home, \nyou spot someone who looks like your wife through
         a restaurant glass - \nkissing another man.\n\n\nYou tell yourself it wasn't
-        her and go home. \nShe wasn't at home.\n\n\n"
+        her and go home. \n\n\nShe wasn't at home.\n\n\n"
       objectReference: {fileID: 0}
     - target: {fileID: 3510510157124164467, guid: 0b52c1650bb0ed94889aed513869262f, type: 3}
       propertyPath: m_text
@@ -1148,7 +1149,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7682875089643457629, guid: 0b52c1650bb0ed94889aed513869262f, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: FinalLevelIntro1, Assembly-CSharp
+      value: FinalLevelIntro2, Assembly-CSharp
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 7397721030038848064, guid: 0b52c1650bb0ed94889aed513869262f, type: 3}
@@ -1178,9 +1179,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 770338176}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1e116dba0c55c364db737ca5c3e42044, type: 3}
+  m_Script: {fileID: 11500000, guid: 008002d9fbbdf6d419c931ae2b8c11ab, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::FinalLevelIntro1
+  m_EditorClassIdentifier: Assembly-CSharp::FinalLevelIntro2
   openingNarration2: {fileID: 770338176}
   crosshair: {fileID: 510211248}
   player: {fileID: 1404608486}
@@ -1467,7 +1468,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FinalLevelIntro
   openingNarration: {fileID: 1155778913}
-  openingNarration2: {fileID: 770338176}
+  openingNarration1: {fileID: 226171993}
   crosshair: {fileID: 510211248}
   player: {fileID: 1404608486}
 --- !u!1001 &1179996657
@@ -1597,7 +1598,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PauseMenuFinal
   openingNarration: {fileID: 1155778914}
-  openingNarration2: {fileID: 770338177}
+  openingNarration2: {fileID: 0}
   crosshair: {fileID: 510211248}
   pauseMenu: {fileID: 615975744}
   player: {fileID: 1404608486}
@@ -1924,8 +1925,8 @@ RectTransform:
   - {fileID: 167481645}
   - {fileID: 1179996658}
   - {fileID: 1155778912}
-  - {fileID: 770338175}
   - {fileID: 226171992}
+  - {fileID: 770338175}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}

@@ -3,6 +3,7 @@ using UnityEngine;
 
 public class FinalLevelIntro1 : MonoBehaviour
 {
+    [SerializeField] private GameObject openingNarration1;
     [SerializeField] private GameObject openingNarration2;
     [SerializeField] private GameObject crosshair;
 
@@ -24,23 +25,17 @@ public class FinalLevelIntro1 : MonoBehaviour
         isHidden = false;
 
         crosshair.SetActive(false);
-        openingNarration2.SetActive(true);
+        openingNarration1.SetActive(true);
 
         playerController.enabled = false;
     }
 
-    public void StartLevel() {
-        openingNarration2.SetActive(false);
-        crosshair.SetActive(true);
+    public void NextNarration() {
+        openingNarration1.SetActive(false);
 
         isHidden = true;
 
-        Cursor.lockState = CursorLockMode.Locked;
-        Cursor.visible = false;
-
-        playerController.enabled = true;
-
-        levelTimer.StartTimer();
+        openingNarration2.SetActive(true);
     }
 
     public bool getIsHidden() {

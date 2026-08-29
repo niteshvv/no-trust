@@ -4,7 +4,7 @@ using UnityEngine;
 public class FinalLevelIntro : MonoBehaviour
 {
     [SerializeField] private GameObject openingNarration;
-    [SerializeField] private GameObject openingNarration2;
+    [SerializeField] private GameObject openingNarration1;
     [SerializeField] private GameObject crosshair;
 
     [SerializeField] private GameObject player;
@@ -32,7 +32,7 @@ public class FinalLevelIntro : MonoBehaviour
 
         isHidden = true;
 
-        openingNarration2.SetActive(true);
+        openingNarration1.SetActive(true);
     }
 
     public bool getIsHidden() {
