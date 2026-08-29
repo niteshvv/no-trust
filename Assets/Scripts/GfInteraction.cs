@@ -14,7 +14,7 @@ public class GfInteraction : MonoBehaviour, IInteractable {
     }
     public void Interact() {
         count++;
-        if (count >= 5) {
+        if (count >= 3) {
             audioSource.PlayOneShot(audioClip);
             animator.SetTrigger("Touching");
             count = 0;
