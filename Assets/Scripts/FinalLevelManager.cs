@@ -1,6 +1,7 @@
 using System.Collections;
 using TMPro;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class FinalLevelManager : MonoBehaviour
 {
@@ -32,6 +33,8 @@ public class FinalLevelManager : MonoBehaviour
         }
 
         yield return StartCoroutine(levelFade.FadeToBlack());
+
+        SceneManager.LoadScene("MainMenu");
 
         Debug.Log("FINAL LEVEL COMPLETE!");
     }
