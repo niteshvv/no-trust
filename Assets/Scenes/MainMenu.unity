@@ -1521,7 +1521,13 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8344989113737721771, guid: c9ba6093c4512f0418cd085ba14d429a, type: 3}
       insertIndex: 6
       addedObject: {fileID: 1163153720}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2394936566167058590, guid: c9ba6093c4512f0418cd085ba14d429a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1465669441}
+    - targetCorrespondingSourceObject: {fileID: 1328662993843334224, guid: c9ba6093c4512f0418cd085ba14d429a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2097267306}
   m_SourcePrefab: {fileID: 100100000, guid: c9ba6093c4512f0418cd085ba14d429a, type: 3}
 --- !u!4 &1163153720 stripped
 Transform:
@@ -1607,6 +1613,24 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1465669437 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2394936566167058590, guid: c9ba6093c4512f0418cd085ba14d429a, type: 3}
+  m_PrefabInstance: {fileID: 983019310}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1465669441
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1465669437}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17d6303898ee05c408ea9a84702deddd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DrinkInteract
+  cameraWobble: {fileID: 1706064236}
 --- !u!1 &1500996890
 GameObject:
   m_ObjectHideFlags: 0
@@ -1914,6 +1938,26 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 17122abbbceef214d87a4d8ccab2ca11, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StartGame
+--- !u!1 &1706064231 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3481995983210423175, guid: f0c5f8efaf03be74db28042ef1239322, type: 3}
+  m_PrefabInstance: {fileID: 2094733893}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1706064236
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1706064231}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2fcd0154ca255ad4ba20a88adc07fd34, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraWobble
+  wobbleAmount: 2
+  wobbleSpeed: 5
+  wobbleDuration: 10
 --- !u!1 &1809828359
 GameObject:
   m_ObjectHideFlags: 0
@@ -2190,11 +2234,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 530925012429534948, guid: f0c5f8efaf03be74db28042ef1239322, type: 3}
       propertyPath: RotationSpeed
-      value: 1
+      value: 1.5
       objectReference: {fileID: 0}
     - target: {fileID: 868325209821286083, guid: f0c5f8efaf03be74db28042ef1239322, type: 3}
       propertyPath: interactDistance
-      value: 1.5
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 1493700769569811886, guid: f0c5f8efaf03be74db28042ef1239322, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2267,8 +2311,29 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 3481995983210423175, guid: f0c5f8efaf03be74db28042ef1239322, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1706064236}
   m_SourcePrefab: {fileID: 100100000, guid: f0c5f8efaf03be74db28042ef1239322, type: 3}
+--- !u!1 &2097267302 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1328662993843334224, guid: c9ba6093c4512f0418cd085ba14d429a, type: 3}
+  m_PrefabInstance: {fileID: 983019310}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2097267306
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2097267302}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17d6303898ee05c408ea9a84702deddd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DrinkInteract
+  cameraWobble: {fileID: 1706064236}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
