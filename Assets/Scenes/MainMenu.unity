@@ -2188,6 +2188,10 @@ PrefabInstance:
       propertyPath: JumpHeight
       value: 0.25
       objectReference: {fileID: 0}
+    - target: {fileID: 530925012429534948, guid: f0c5f8efaf03be74db28042ef1239322, type: 3}
+      propertyPath: RotationSpeed
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 868325209821286083, guid: f0c5f8efaf03be74db28042ef1239322, type: 3}
       propertyPath: interactDistance
       value: 1.5
