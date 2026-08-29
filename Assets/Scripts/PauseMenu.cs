@@ -6,7 +6,7 @@ using UnityEngine.SceneManagement;
 
 public class PauseMenu : MonoBehaviour
 {
-    [SerializeField] private Level1Intro openingNarration;
+    [SerializeField] private LevelTimer levelTimer;
     [SerializeField] private GameObject crosshair;
     [SerializeField] private GameObject pauseMenu;
 
@@ -39,7 +39,7 @@ public class PauseMenu : MonoBehaviour
 
     void Update()
     {
-        if (inputActions.Player.Pause.WasPressedThisFrame() && openingNarration.getIsHidden()) {
+        if (inputActions.Player.Pause.WasPressedThisFrame() && levelTimer.getTimer()) {
             TogglePauseGame();
         }
     }

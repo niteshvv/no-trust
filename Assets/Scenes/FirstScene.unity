@@ -71686,6 +71686,17 @@ SkinnedMeshRenderer:
     m_Center: {x: -0.0001949626, y: -9.313226e-10, z: 0.01347883}
     m_Extent: {x: 0.004254264, y: 0.024668451, z: 0.012929056}
   m_DirtyAABB: 0
+--- !u!114 &1797519831 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5238429485015717556, guid: c8ca7a51266efea4b97a21f2673d5ccf, type: 3}
+  m_PrefabInstance: {fileID: 1492973536228657782}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aadfca19e7a46044c9074f99c6e0b514, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LevelTimer
 --- !u!1 &1799734589
 GameObject:
   m_ObjectHideFlags: 0
@@ -85652,6 +85663,10 @@ PrefabInstance:
       propertyPath: crosshair
       value: 
       objectReference: {fileID: 1652952577}
+    - target: {fileID: 1718986521474307337, guid: 2d7e3694ab405e349854885a43ccbe08, type: 3}
+      propertyPath: levelTimer
+      value: 
+      objectReference: {fileID: 1797519831}
     - target: {fileID: 1718986521474307337, guid: 2d7e3694ab405e349854885a43ccbe08, type: 3}
       propertyPath: openingNarration
       value: 

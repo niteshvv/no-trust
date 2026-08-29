@@ -13,8 +13,6 @@ public class Level1Intro : MonoBehaviour
 
     private LevelTimer levelTimer;
 
-    private bool isHidden = false;
-
     void Start()
     {
         playerController = player.GetComponent<FirstPersonController>();
@@ -23,8 +21,6 @@ public class Level1Intro : MonoBehaviour
 
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
-
-        isHidden = false;
 
         crosshair.SetActive(false);
         openingNarration.SetActive(true);
@@ -36,8 +32,6 @@ public class Level1Intro : MonoBehaviour
         openingNarration.SetActive(false);
         crosshair.SetActive(true);
 
-        isHidden = true;
-
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
 
@@ -45,9 +39,5 @@ public class Level1Intro : MonoBehaviour
 
         levelTimer.StartTimer();
         butterflyManager.ShowFirstRequest();
-    }
-
-    public bool getIsHidden() {
-        return isHidden;
     }
 }

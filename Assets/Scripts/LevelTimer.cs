@@ -93,4 +93,8 @@ public class LevelTimer : MonoBehaviour
     public void StopTimer() {
         timerRunning = false;
     }
+
+    public bool getTimer() {
+        return timerRunning;
+    }
 }

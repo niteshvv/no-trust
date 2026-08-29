@@ -11,8 +11,6 @@ public class FinalLevelIntro2 : MonoBehaviour
 
     private LevelTimer levelTimer;
 
-    private bool isHidden = false;
-
     void Start()
     {
         playerController = player.GetComponent<FirstPersonController>();
@@ -20,8 +18,6 @@ public class FinalLevelIntro2 : MonoBehaviour
 
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
-
-        isHidden = false;
 
         crosshair.SetActive(false);
         openingNarration2.SetActive(true);
@@ -33,17 +29,11 @@ public class FinalLevelIntro2 : MonoBehaviour
         openingNarration2.SetActive(false);
         crosshair.SetActive(true);
 
-        isHidden = true;
-
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
 
         playerController.enabled = true;
 
         levelTimer.StartTimer();
-    }
-
-    public bool getIsHidden() {
-        return isHidden;
     }
 }

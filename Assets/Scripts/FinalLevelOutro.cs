@@ -9,16 +9,12 @@ public class FinalLevelOutro : MonoBehaviour
     [SerializeField] private GameObject player;
     private FirstPersonController playerController;
 
-    private bool isHidden = true;
-
     void Start()
     {
         playerController = player.GetComponent<FirstPersonController>();
 
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
-
-        isHidden = false;
 
         crosshair.SetActive(false);
 
@@ -31,9 +27,5 @@ public class FinalLevelOutro : MonoBehaviour
         Cursor.visible = false;
         playerController.enabled = true;
         SceneManager.LoadScene("MainMenu");
-    }
-
-    public bool getIsHidden() {
-        return isHidden;
     }
 }
