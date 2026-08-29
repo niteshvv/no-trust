@@ -1767,7 +1767,7 @@ PrefabInstance:
       objectReference: {fileID: 877506154}
     - target: {fileID: 5238429485015717556, guid: c8ca7a51266efea4b97a21f2673d5ccf, type: 3}
       propertyPath: timeLimit
-      value: 300
+      value: 180
       objectReference: {fileID: 0}
     - target: {fileID: 5238429485015717556, guid: c8ca7a51266efea4b97a21f2673d5ccf, type: 3}
       propertyPath: timerText
