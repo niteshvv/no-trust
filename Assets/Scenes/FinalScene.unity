@@ -2421,6 +2421,14 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 7416799113927902715, guid: f0c5f8efaf03be74db28042ef1239322, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 25
+      objectReference: {fileID: 0}
+    - target: {fileID: 7416799113927902715, guid: f0c5f8efaf03be74db28042ef1239322, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 25
+      objectReference: {fileID: 0}
     - target: {fileID: 7557258407676040443, guid: f0c5f8efaf03be74db28042ef1239322, type: 3}
       propertyPath: m_ClearFlags
       value: 2
