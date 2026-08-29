@@ -7,6 +7,7 @@ public class FinalLevelManager : MonoBehaviour
 {
     [SerializeField] private TMP_Text clueCounter;
     [SerializeField] private LevelFade levelFade;
+    [SerializeField] private GameObject endingNarration;
 
     private int cluesFound = 0;
     private int totalClues = 5;
@@ -34,7 +35,7 @@ public class FinalLevelManager : MonoBehaviour
 
         yield return StartCoroutine(levelFade.FadeToBlack());
 
-        SceneManager.LoadScene("MainMenu");
+        endingNarration.SetActive(true);
 
         Debug.Log("FINAL LEVEL COMPLETE!");
     }

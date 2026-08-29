@@ -9,6 +9,7 @@ public class PauseMenuFinal : MonoBehaviour
     [SerializeField] private FinalLevelIntro openingNarration;
     [SerializeField] private FinalLevelIntro1 openingNarration1;
     [SerializeField] private FinalLevelIntro2 openingNarration2;
+    [SerializeField] private FinalLevelOutro endingNarration;
     [SerializeField] private GameObject crosshair;
     [SerializeField] private GameObject pauseMenu;
 
@@ -41,7 +42,11 @@ public class PauseMenuFinal : MonoBehaviour
 
     void Update()
     {
-        if (inputActions.Player.Pause.WasPressedThisFrame() && openingNarration.getIsHidden() && openingNarration1.getIsHidden() && openingNarration2.getIsHidden()) {
+        if (inputActions.Player.Pause.WasPressedThisFrame() && 
+            openingNarration.getIsHidden() && 
+            openingNarration1.getIsHidden() && 
+            openingNarration2.getIsHidden() && 
+            endingNarration.getIsHidden()) {
             TogglePauseGame();
         }
     }
