@@ -346,11 +346,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2409633684980043966, guid: 0b52c1650bb0ed94889aed513869262f, type: 3}
       propertyPath: m_text
-      value: 'Life had taken you both to a comfortable routine.
+      value: 'Life had settled you into a comfortable routine.
 
 
 
-        You were
+        You went
         away on a month-long trip with your friends,
 
         but returned earlier
@@ -1409,7 +1409,7 @@ PrefabInstance:
     - target: {fileID: 2409633684980043966, guid: 0b52c1650bb0ed94889aed513869262f, type: 3}
       propertyPath: m_text
       value: "She's the one who proposed.\n\n\nAnd a few years later, you finally
-        got married.\n\n\n\n\"I\u2019m so lucky to have you\" she still said.\n"
+        got married.\n\n\n\n\"I\u2019m so lucky to have you,\" she still said.\n"
       objectReference: {fileID: 0}
     - target: {fileID: 3510510157124164467, guid: 0b52c1650bb0ed94889aed513869262f, type: 3}
       propertyPath: m_text
