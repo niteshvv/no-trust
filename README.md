@@ -43,7 +43,7 @@ What begins as a seemingly simple task gradually unfolds into a story about dece
 | Unity | Game Engine |
 | C# | Programming and Gameplay Scripting |
 | Git | Version Control |
-| Unity Play | Browser Deployment |
+| Unity Play | Game Publishing |
 | itch.io | Game Publishing |
 
 ## Play the Game
